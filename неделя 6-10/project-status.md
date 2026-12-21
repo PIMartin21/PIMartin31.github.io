@@ -1,17 +1,5 @@
 # SmartWardrobe — отчёт по этапу «Недели 6–10. Основная функциональность»
 
-**Дата отчёта:** 21.12.2026  
-**Проект:** SmartWardrobe — Flutter-приложение для управления гардеробом  
-**Каталог проекта:** `C:\Users\Redmi\Desktop\wardrobe_system\smart_wardrobe`  
-**Платформа:** Android; данные — SQLite, фотографии — файлами в папке приложения  
-**Версия БД:** 7  
-**Автотесты:** 101 (все проходят)  
-**Сборка:** `build\app\outputs\flutter-apk\app-debug.apk`, ~193 МБ (debug)  
-**Источники:** документ «Недели 6–10. Основная функциональность», материалы сессий, `PROJECT-STATUS.md`, `SESSION-STATUS.md`, `README.md`, `TEST-CASES.md`, код проекта.
-
-**Репозиторий:** https://github.com/PIMartin21/PIMartin31.github.io  
-**Эта папка:** `неделя 6-10/`
-
 **Состав папки:**
 
 | Файл | Назначение |
